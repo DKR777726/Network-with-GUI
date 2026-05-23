@@ -4,6 +4,14 @@ A delightful, custom PySide6 desktop email client featuring a nostalgic **Y2K re
 
 ---
 
+## 👥 Team Members
+
+* **Hossam Ahmed** (ID: 2405306)
+* **Youssef Ahmed** (ID: 2405336)
+* **Yehia Mohamed** (ID: 2405326)
+
+---
+
 ## 📸 Key Features
 
 * **Retro Webcore Aesthetic**: Styled using custom Qt Style Sheets (QSS) with rounded borders, soft pastels, custom font rules (Comic Sans / MS Sans Serif), and vintage icon elements.
